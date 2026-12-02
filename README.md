@@ -6,7 +6,8 @@ frames, restriction sites and GC content, zoomable from the whole record to sing
 
 **Open it: https://mycellome.github.io/rx-sequence-studio/**
 
-- Type an accession (`NC_045512.2`, `J01749.1`) or words (`pBR322`, `phage lambda`) to search NCBI's titles.
+- Type an accession (`NC_045512.2`, `J01749.1`) or words to search NCBI: an organism (`Mycoplasma genitalium`), a
+  gene's symbol (`BRCA1`), or words in records' titles (`pBR322`, `phage lambda`).
 - In the record shown, type bases (`21563-25384`, `1.5k-3k`), a feature (`S`, `bla`, `COX1`), a coding sequence's
   residues (`S:614`: their codons marked) or an enzyme (`EcoRI`).
 - Drop a GenBank or FASTA file on the page to open it: it is read in your browser and sent nowhere.
