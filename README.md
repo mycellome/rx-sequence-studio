@@ -7,11 +7,13 @@ frames, restriction sites and GC content, zoomable from the whole record to sing
 **Open it: https://mycellome.github.io/rx-sequence-studio/**
 
 - Type an accession (`NC_045512.2`, `J01749.1`) or words (`pBR322`, `phage lambda`) to search NCBI's titles.
-- In the record shown, type bases (`21563-25384`, `1.5k-3k`), a feature (`S`, `bla`, `COX1`) or an enzyme (`EcoRI`).
+- In the record shown, type bases (`21563-25384`, `1.5k-3k`), a feature (`S`, `bla`, `COX1`), a coding sequence's
+  residues (`S:614`: their codons marked) or an enzyme (`EcoRI`).
 - Drop a GenBank or FASTA file on the page to open it: it is read in your browser and sent nowhere.
 - Zoom with the wheel, a pinch, − / + / Whole or a double-click; drag to pan. Click anything for its card; a coding
   sequence's card has its protein and a link to it in [Protein Studio](https://mycellome.github.io/rx-protein-studio/).
-- The address keeps the record and the view: `?id=NC_045512.2#21563-25384`.
+- The address keeps the record and the view: `?id=NC_045512.2#21563-25384`. It can name residues too:
+  `?id=NM_000546.6#NP_000537.3:R175` opens TP53's mRNA at the codon of R175 — Protein Studio's cards link this way.
 
 Everything is read or computed in the page: records come from NCBI's E-utilities, proteins' entries from UniProt,
 both straight from your browser. There is no server.
